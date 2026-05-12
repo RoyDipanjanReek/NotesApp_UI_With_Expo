@@ -1,50 +1,151 @@
-# Welcome to your Expo app 👋
+# 📝 Notes App UI - Expo & React Native
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A modern Notes App UI built using **Expo** and **React Native** with dark/light theme support, search functionality, animated note cards, and a fully designed note editor screen.
 
-## Get started
+---
 
-1. Install dependencies
+# ✨ Features
 
-   ```bash
-   npm install
-   ```
+## 📋 Notes Home Screen
+- FlatList based notes rendering
+- Modern animated note cards
+- Search functionality
+- Dark / Light mode toggle
+- Floating Action Button (+)
 
-2. Start the app
+## ✍️ Note Editor Screen
+- Create/Edit Note UI
+- Note title input
+- Multiline content editor
+- KeyboardAvoidingView support
+- ImageBackground header
+- Save & Back buttons using Pressable
 
-   ```bash
-   npx expo start
-   ```
+## 🎨 UI Features
+- Theme system
+- Smooth press animations
+- Responsive layout
+- Reusable styles
+- Clean modern design
 
-In the output, you'll find options to open the app in a
+---
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+# 📸 Screenshots
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## Home Screen
+![Home](./assets/homeScreen.jpeg)
 
-## Get a fresh project
+## Editor Screen
+![Editor](./assets/NoteAddScreen.jpeg)
 
-When you're ready, run:
+## Dark Screen
+![Editor](./assets/DarkMode.jpeg)
+
+---
+
+# 🎥 Demo Video
+
+Add your demo video here:
+
+
+Example:
+
+[▶ Watch Demo](https://x.com/Dipanjan1572003/status/2054203482224353298)
+
+---
+
+# 🛠️ Tech Stack
+
+- React Native
+- Expo
+- TypeScript
+- FlatList
+- Pressable
+- KeyboardAvoidingView
+- ImageBackground
+- StyleSheet API
+
+---
+
+# 📂 Project Structure
 
 ```bash
-npm run reset-project
+project/
+│
+├── app/
+│   └── index.tsx
+│
+├── README.md
+└── package.json
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+# 🚀 Installation
 
-To learn more about developing your project with Expo, look at the following resources:
+Clone the repository:
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```bash
+git clone https://github.com/your-username/notes-app-ui.git
+```
 
-## Join the community
+Move into the project folder:
 
-Join our community of developers creating universal apps.
+```bash
+cd notes-app-ui
+```
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the Expo server:
+
+```bash
+npx expo start
+```
+
+---
+
+# 📱 Run on Mobile
+
+Install **Expo Go** on your device:
+
+- Android → Google Play Store
+- iPhone → App Store
+
+Then scan the QR code from terminal.
+
+---
+
+# 🔍 Search Functionality
+
+The search bar filters notes dynamically based on:
+- Note title
+- Note preview/content
+
+Implemented using:
+```tsx
+notes.filter()
+```
+
+---
+
+# 🌙 Theme Support
+
+Supports:
+- Dark Mode
+- Light Mode
+- Manual Theme Toggle
+- System Theme Detection
+
+
+---
+
+# 👨‍💻 Author
+
+Built by Dipanjan Roy 🚀
+
+Learning React Native one project at a time.
